@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="demo"></p>
+    <button id="myBtn">Click me!</button>
+
+    <script>
+
+        const myPara = document.getElementById("demo");
+        const btn = document.getElementById("myBtn");
+
+          btn.addEventListener("click", function() { 
+            myPara.textContent = "You clicked the button!";
+            myPara.style.color = "green";
+        });
+
+        myPara.innerHTML = "Hello, DOM!";
+        myPara.style.color = "black";
+        myPara.style.backgroundColor = "red";
+        myPara.style.fontSize = "32px";
+        myPara.textContent = "Changed with textContent!";
+    </script>
+</body>
+</html>
